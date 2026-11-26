@@ -1,2 +1,13 @@
-# Portal-Mukien-Sang-Ben-Overview
-Portafolio público: propósito, diseño y avances del portal académico de la Dra. Mu-kien Sang Ben.
+<img src="assets/portal.svg" alt="Portal académico de la Dra. Mu-kien Sang Ben · Vista pública" width="100%">
+
+# Portal académico de la Dra. Mu-kien Sang Ben
+
+Proyecto de diseño y desarrollo del portal académico en Jokxer HomeLab.
+
+[Propuesta editorial](docs/propuesta.md) · [Avances y alcance](docs/avances.md) · [HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview)
+
+[Abrir la portada provisional](https://mukien.jokxer.dev/) · [HomeLab público](https://github.com/jokxer8/Jokxer-HomeLab-Overview)
+
+**Corte del 26 de noviembre de 2026.** La portada provisional está publicada y respondió con HTTP 200 y TLS válido durante la comprobación registrada. El enlace es provisional. Es una página estática: la biblioteca, el lector, el panel, los perfiles y el formulario todavía no están implementados.
+
+El objetivo es reunir en un solo lugar su trayectoria, bibliografía, proyectos de investigación y créditos del equipo. Este repositorio documenta el proyecto; no aloja libros, credenciales ni registros operativos.
