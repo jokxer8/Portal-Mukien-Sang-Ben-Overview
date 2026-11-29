@@ -1,5 +1,7 @@
 # Plan maestro público · Portal académico de la Dra. Mu-kien Sang Ben
 
+[Vista visual: Línea de desarrollo del portal](README.md#línea-de-desarrollo-del-portal)
+
 [Inicio](README.md) · [Propuesta editorial](docs/propuesta.md) · [Avances](docs/avances.md) · [Aprender con el proyecto](EN-PALABRAS-SIMPLES.md)
 
 El objetivo es reunir trayectoria, obra, proyectos y contribuciones del equipo en un portal académico accesible.

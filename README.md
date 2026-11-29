@@ -14,4 +14,14 @@ Proyecto de diseño y desarrollo del portal académico en Jokxer HomeLab.
 
 El objetivo es reunir en un solo lugar su trayectoria, bibliografía, proyectos de investigación y créditos del equipo. Este repositorio documenta el proyecto; no aloja libros, credenciales ni registros operativos.
 
+
+## Línea de desarrollo del portal
+
+![Portada provisional publicada. Trayectoria y proyectos, biblioteca, equipo y entrega permanecen en fases posteriores.](./assets/diagramas/desarrollo-del-portal.svg)
+
+El gráfico muestra cuál es el entregable visible y cuáles dependen de revisión editorial, permisos y validación. No presenta como activa ninguna sección futura.
+
+[Propuesta editorial](docs/propuesta.md) · [Pruebas de la portada](docs/avances.md)
+
+
 [Volver a Proyectos y evidencia](https://github.com/jokxer8#proyectos-y-evidencia)
