@@ -9,3 +9,9 @@
 - El respaldo local incluyó la portada provisional y su configuración de hosting. La recepción independiente en Windows se comprobó por SHA-256 en una ejecución asistida. La restauración funcional ya ensayada fue para un sitio de prueba separado; falta el ensayo del portal provisional en sí.
 
 Próximo hito: revisar contenido, créditos y navegación con una vista previa antes de publicar la versión completa.
+
+| Estado al corte | Qué significa |
+|---|---|
+| Portada verificada | Se comprobó la entrega de la página y los estilos previstos. |
+| Recuperación del portal pendiente | Recibir y validar la copia no reemplaza restaurarla. El ensayo del sitio de muestra no prueba la restauración de este portal. |
+| Catálogo y lector propuestos | Todavía corresponde revisar fichas, permisos y navegación en una vista previa. Consulta los [criterios de la biblioteca](propuesta.md#cómo-se-revisará-la-biblioteca). |
