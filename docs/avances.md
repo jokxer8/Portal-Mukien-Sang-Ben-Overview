@@ -15,3 +15,9 @@ Próximo hito: revisar contenido, créditos y navegación con una vista previa a
 | Portada verificada | Se comprobó la entrega de la página y los estilos previstos. |
 | Recuperación del portal pendiente | Recibir y validar la copia no reemplaza restaurarla. El ensayo del sitio de muestra no prueba la restauración de este portal. |
 | Catálogo y lector propuestos | Todavía corresponde revisar fichas, permisos y navegación en una vista previa. Consulta los [criterios de la biblioteca](propuesta.md#cómo-se-revisará-la-biblioteca). |
+
+## Actualización del 30 de noviembre · continuidad de la portada
+
+La portada provisional dejó de responder por el fallo de arranque del alojamiento compartido. Tras recuperar el servidor web se volvió a observar **HTTP 200 y TLS válido**. La generación de Hosting que incluye esa portada se inspeccionó y se verificó también en Windows mediante SHA-256.
+
+La evidencia confirma disponibilidad recuperada y una copia íntegra. No confirma haber restaurado la portada desde esa copia. El catálogo, lector, perfiles y formulario no se publicaron en ese corte. [Caso público de continuidad](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/continuidad-nas-2026-11-30.md).
