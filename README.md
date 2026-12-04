@@ -15,6 +15,8 @@ Proyecto de diseño y desarrollo del portal académico en Jokxer HomeLab.
 El objetivo es reunir en un solo lugar su trayectoria, bibliografía, proyectos de investigación y créditos del equipo. Este repositorio documenta el proyecto; no aloja libros, credenciales ni registros operativos.
 
 
+**Última evidencia documentada:** la portada respondió tras la recuperación del NAS el 3 de diciembre. El catálogo, el lector y la restauración específica siguen pendientes. [Avance y límites](docs/avances.md#actualización-del-3-de-diciembre--retorno-tras-reinicio).
+
 ## Línea de desarrollo del portal
 
 ![Portada provisional publicada. Trayectoria y proyectos, biblioteca, equipo y entrega permanecen en fases posteriores.](./assets/diagramas/desarrollo-del-portal.svg)
