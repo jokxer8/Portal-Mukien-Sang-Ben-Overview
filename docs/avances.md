@@ -20,8 +20,8 @@ Próximo hito: revisar contenido, créditos y navegación con una vista previa a
 
 La portada provisional dejó de responder por el fallo de arranque del alojamiento compartido. Tras recuperar el servidor web se volvió a observar **HTTP 200 y TLS válido**. La generación de Hosting que incluye esa portada se inspeccionó y se verificó también en Windows mediante SHA-256.
 
-La evidencia confirma disponibilidad recuperada y una copia íntegra. No confirma haber restaurado la portada desde esa copia. El catálogo, lector, perfiles y formulario no se publicaron en ese corte. [Caso público de continuidad](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/continuidad-nas-2026-11-30.md).
+La evidencia confirma disponibilidad recuperada y una copia íntegra. No confirma haber restaurado la portada desde esa copia. El catálogo, lector, perfiles y formulario no se publicaron en ese corte. [Caso público de continuidad](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/continuidad-nas-2026-11-30.md).
 
 ## Actualización del 3 de diciembre · retorno tras reinicio
 
-En la prueba de retorno de servicios del HomeLab, la portada respondió con **HTTP 200**. No se probó la restauración desde copia ni la entrega de la biblioteca. TLS y coincidencia de archivos descritos arriba corresponden a sus fechas originales. [Caso de continuidad](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/continuidad-nas-2026-12-03.md).
+En la prueba de retorno de servicios del HomeLab, la portada respondió con **HTTP 200**. No se probó la restauración desde copia ni la entrega de la biblioteca. TLS y coincidencia de archivos descritos arriba corresponden a sus fechas originales. [Caso de continuidad](https://github.com/jokxer8/Jokxer-HomeLab-Overview/blob/main/docs/respaldos-y-continuidad/continuidad-nas-2026-12-03.md).

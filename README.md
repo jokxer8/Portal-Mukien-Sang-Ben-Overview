@@ -6,7 +6,7 @@ Proyecto de diseño y desarrollo del portal académico en Jokxer HomeLab.
 
 [Propuesta editorial](docs/propuesta.md) · [Avances y alcance](docs/avances.md) · [HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview)
 
-**Ruta de lectura:** [Plan maestro](PLAN-MAESTRO.md) · [En palabras simples](EN-PALABRAS-SIMPLES.md) · [Índice de documentos](docs/README.md)
+**Ruta de lectura:** [Plan maestro](PLAN-MAESTRO.md) · [En palabras simples](docs/EN-PALABRAS-SIMPLES.md) · [Índice de documentos](docs/README.md)
 
 [Abrir la portada provisional](https://mukien.jokxer.dev/)
 

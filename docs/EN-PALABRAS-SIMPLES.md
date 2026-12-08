@@ -1,6 +1,6 @@
 # En palabras simples · Portal académico
 
-[Inicio](README.md) · [Plan maestro](PLAN-MAESTRO.md) · [Avances](docs/avances.md)
+[Inicio](../README.md) · [Plan maestro](../PLAN-MAESTRO.md) · [Avances](avances.md)
 
 ## 1. Portada y navegación
 
