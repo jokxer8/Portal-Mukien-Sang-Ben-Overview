@@ -8,20 +8,31 @@ Proyecto de diseño y desarrollo del portal académico en Jokxer HomeLab.
 
 **Ruta de lectura:** [Plan maestro](PLAN-MAESTRO.md) · [En palabras simples](docs/EN-PALABRAS-SIMPLES.md) · [Índice de documentos](docs/README.md)
 
-[Abrir la portada provisional](https://mukiensang.com/)
+[Abrir el portal académico](https://mukiensang.com/)
 
-**Corte del 12 de diciembre de 2026.** La portada provisional está publicada en el dominio oficial. La migración quedó comprobada con HTTP 200 por la ruta pública y se verificó la redirección de la variante con «www». El encabezado y la pestaña del navegador incorporaron el monograma MKS. La biblioteca, el lector y las demás secciones editoriales no están publicados.
+**Corte del 22 de diciembre de 2026 · 23:12 (Santo Domingo).** El portal completo está publicado en el dominio oficial. La navegación, el diseño editorial, las fichas, el equipo y el lector digital de tres obras se revisaron durante la migración. Kelvin confirmó una apertura más rápida de los libros y funcionamiento sin problemas; la mejora de tiempo de apertura no se cuantificó.
 
-El objetivo es reunir en un solo lugar su trayectoria, bibliografía, proyectos de investigación y créditos del equipo. Este repositorio documenta el proyecto; no aloja libros, credenciales ni registros operativos.
+| Entrega | Estado |
+|---|---|
+| Portal público y diseño editorial | Publicados y aprobados |
+| Biblioteca digital | Operativa para las tres obras del corte |
+| Optimización del lector | Aprobada; bloques de 512 KiB |
+| Administración privada | Siguiente etapa, aún no implementada |
+| Persistencia centralizada | Pendiente |
+| Recuperación integral de la versión actual | Pendiente de ensayo aislado |
+
+La fase 05 (migración al NAS) queda cerrada. La fase 06.01 (administración privada) será el punto de continuación, cuando se retome el proyecto.
+
+El objetivo del portal es reunir en un solo lugar su trayectoria, bibliografía, proyectos de investigación y créditos del equipo. Este repositorio documenta el proyecto; no aloja libros, credenciales ni registros operativos.
 
 **Recuperación:** la versión anterior de la portada se sirvió desde una copia en un entorno aislado el 5 de diciembre. Falta comprobar la restauración de la versión posterior a la migración. [Avances y límites](docs/avances.md#restauración-aislada--5-de-diciembre-de-2026).
 
 ## Línea de desarrollo del portal
 
-![Portada provisional publicada. Trayectoria y proyectos, biblioteca, equipo y entrega permanecen en fases posteriores.](./assets/diagramas/desarrollo-del-portal.svg)
+![Recorrido del portal: preservación, desarrollo y migración realizados; administración privada y persistencia pendientes.](./assets/diagramas/desarrollo-del-portal.svg)
 
-El gráfico muestra cuál es el entregable visible y cuáles dependen de revisión editorial, permisos y validación. No presenta como activa ninguna sección futura.
+El gráfico distingue las entregas ya aprobadas de las fases pendientes y señala el siguiente punto de trabajo.
 
-[Propuesta editorial](docs/propuesta.md) · [Pruebas de la portada](docs/avances.md)
+[Propuesta editorial](docs/propuesta.md) · [Pruebas y evolución del portal](docs/avances.md)
 
 [Volver a Proyectos y evidencia](https://github.com/jokxer8#proyectos-y-evidencia)
