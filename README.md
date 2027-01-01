@@ -2,6 +2,8 @@
 
 # Portal académico de la Dra. Mu-kien Sang Ben
 
+**Vitrina pública · portal** · [Mapa de proyectos Jokxer](https://github.com/jokxer8/jokxer8/blob/main/docs/MAPA-DE-PROYECTOS.md) · [Avances](docs/avances.md) · [Proyectos HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview)
+
 Proyecto de diseño y desarrollo del portal académico en Jokxer HomeLab.
 
 [Propuesta editorial](docs/propuesta.md) · [Avances y alcance](docs/avances.md) · [HomeLab](https://github.com/jokxer8/Jokxer-HomeLab-Overview)
